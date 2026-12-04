@@ -17,6 +17,7 @@ if (!function_exists('cmsTestimonialsPageTabStyles')) {
             .rooma-testimonials-wrap ul.tabs {
                 padding: 0;
                 list-style: none;
+                text-align: center;
                 margin: 0 0 12px;
             }
             .rooma-testimonials-wrap ul.tabs li {
